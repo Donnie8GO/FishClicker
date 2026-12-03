@@ -8,6 +8,7 @@
       "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
+    --color-blue-200: oklch(88.2% 0.059 254.128);
     --color-blue-300: oklch(80.9% 0.105 251.813);
     --text-3xl: 1.875rem;
     --text-3xl--line-height: calc(2.25 / 1.875);
@@ -171,6 +172,9 @@
   .h-screen {
     height: 100vh;
   }
+  .w-screen {
+    width: 100vw;
+  }
   .items-center {
     align-items: center;
   }
@@ -179,6 +183,9 @@
   }
   .rounded-full {
     border-radius: calc(infinity * 1px);
+  }
+  .bg-blue-200 {
+    background-color: var(--color-blue-200);
   }
   .bg-blue-300 {
     background-color: var(--color-blue-300);
